@@ -1,5 +1,3 @@
 subindo meu primeiro repositório no GitHub através do curso do professor jhonatan de Souza | DEV APRENDER
 
-print("=======HELLO WORLD!=======")
-======= hello world=======
- FIM PROGRAM...
+aprendendo a aprender !
